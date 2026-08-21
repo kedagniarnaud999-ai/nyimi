@@ -1,73 +1,69 @@
-# Welcome to your Lovable project
+# Nyimi — Shared Mobility / Ride Sharing Prototype
 
-## Project info
+Nyimi is a digital mobility prototype designed to facilitate the discovery and sharing of rides between people travelling along similar routes. The application provides a simple flow for finding available rides, proposing a ride and managing a user profile.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Problem
 
-## How can I edit this code?
+People travelling between the same areas often have difficulty discovering compatible journeys and coordinating shared transport. This creates unused vehicle capacity, fragmented information and unnecessary mobility costs.
 
-There are several ways of editing your application.
+## Solution
 
-**Use Lovable**
+Nyimi provides a digital space where users can browse available rides, propose their own journeys and connect through a structured mobility experience.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Current prototype
 
-Changes made via Lovable will be committed automatically to this repo.
+The repository contains a React/Vite web application with:
 
-**Use your preferred IDE**
+- Ride discovery/listing
+- Ride proposal flow
+- User authentication
+- User profile
+- Routing between core mobility screens
+- Supabase integration foundation
+- Map-related dependencies using Leaflet and Mapbox
+- Analytics integration
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## Main user flows
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+1. Discover available rides
+2. Review a journey
+3. Propose a ride
+4. Authenticate and manage a profile
+5. Progressively connect riders and drivers through the platform
 
-Follow these steps:
+## Technology
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
+- React 18
 - TypeScript
-- React
-- shadcn-ui
+- Vite
 - Tailwind CSS
+- shadcn/ui / Radix UI
+- React Router
+- TanStack Query
+- Supabase
+- Leaflet / React Leaflet
+- Mapbox GL
+- Vercel Analytics
 
-## How can I deploy this project?
+## Project status
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+🟡 **Prototype / early MVP**
 
-## Can I connect a custom domain to my Lovable project?
+The core interface and navigation are present. The next step is to validate the mobility use case and strengthen the ride matching, booking, trust and transaction layers.
 
-Yes, you can!
+## Roadmap
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+- Ride matching by route and time
+- Booking/request workflow
+- Driver and passenger verification
+- Ratings and trust mechanisms
+- Notifications
+- Location and route intelligence
+- Payment integration where relevant
+- Safety and reporting features
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+## Author
+
+**Arnaud Kedagni**
+
+[GitHub](https://github.com/kedagniarnaud999-ai)
